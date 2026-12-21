@@ -1,0 +1,28 @@
+.parent1,.parent2 {
+    width: 400px;
+    display: flex;
+
+}
+.parent2{
+    justify-content: center;
+}
+.child{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+ }
+
+.bg-red{
+    background-color: red;
+}
+.bg-green{
+    background-color: green;
+}
+.bg-grey{
+    background-color: grey;
+}
+
+.bg-yellow{
+    background-color: yellow;
+}

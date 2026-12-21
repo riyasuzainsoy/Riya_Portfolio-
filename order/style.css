@@ -1,0 +1,12 @@
+p{
+    color: yellow;
+}
+p{
+    text-decoration: underline;
+}
+#id-select{
+    text-decoration: line-through;
+}
+.class-select{
+    text-decoration: overline;
+}

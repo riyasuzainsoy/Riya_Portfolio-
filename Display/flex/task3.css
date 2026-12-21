@@ -1,0 +1,33 @@
+.parent1,.parent2,.parent3{
+    display: flex;
+
+}
+
+.child{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+
+ }
+
+.bg-red{
+    background-color: red;
+}
+.bg-green{
+    background-color: green;
+}
+.bg-yellow{
+    background-color: yellow;
+}
+.parent1{
+    justify-content:start;
+    width:750px;
+}
+.parent2{
+    width:450px;
+    justify-content: end;
+}
+.parent3{
+    width:750px;
+    justify-content: end;
+}
